@@ -18,7 +18,8 @@ to run.
 This is an early release.
 
 - Tested with LMS 9.1.1 on Windows and Arch Linux, with a SqueezeLite player.
-- The media server is new since version 0.3.0 and has been tested with JPLAY.
+- Also tested with LMS 8.5.2 by a user.
+- The media server is new and has been tested with JPLAY.
 - Not yet tested on macOS, NAS systems or Docker. It uses only what LMS itself ships, so it is expected to work there.
 - Control points differ a great deal. If one does not work, see *Troubleshooting* and report what the log shows.
 
