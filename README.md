@@ -1,6 +1,6 @@
 # UPnP Player & Server for Lyrion Music Server (LMS)
 
-Version 0.3.3 · © 2026 The Optimization Expert PLT, registration no. 201704000244, trading as [AA Audio](https://aa-audio.com.my/lms-upnp-player/). Licensed under GPL-2.0.
+Version 0.3.4 · © 2026 The Optimization Expert PLT, registration no. 201704000244, trading as [AA Audio](https://aa-audio.com.my/lms-upnp-player/). Licensed under GPL-2.0.
 
 This plugin adds two UPnP devices to Lyrion Music Server (LMS):
 

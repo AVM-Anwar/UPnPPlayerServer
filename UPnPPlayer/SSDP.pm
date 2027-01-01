@@ -33,7 +33,7 @@ my $PORT     = 1900;
 my $MAX_AGE  = 86400;
 my $ALIVE    = $MAX_AGE / 2;
 my $MARGIN   = 600;
-my $SERVER   = 'LMS UPnPPlayer/0.3.3 UPnP/1.0';
+my $SERVER   = 'LMS UPnPPlayer/0.3.4 UPnP/1.0';
 
 my ($sock, $ip, $httpPort);
 my @DEVICES;

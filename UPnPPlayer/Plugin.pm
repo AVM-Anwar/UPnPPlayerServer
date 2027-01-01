@@ -17,6 +17,7 @@ use Plugins::UPnPPlayer::Util qw(generateUuid);
 use Plugins::UPnPPlayer::State;
 use Plugins::UPnPPlayer::Renderer;
 use Plugins::UPnPPlayer::LmsEvents;
+use Plugins::UPnPPlayer::LmsFixes;
 use Plugins::UPnPPlayer::RemoteMetadata;
 use Plugins::UPnPPlayer::Settings;
 
@@ -80,12 +81,13 @@ sub initPlugin {
 	$prefs->setChange(sub { Plugins::UPnPPlayer::MediaServer::optionChanged() }, qw(mediaServerLocalFiles mediaServerViews));
 
 	Plugins::UPnPPlayer::RemoteMetadata->init;
+	Plugins::UPnPPlayer::LmsFixes->init;
 	Plugins::UPnPPlayer::LmsEvents->init;
 	Plugins::UPnPPlayer::Renderer->init;
 
 	Plugins::UPnPPlayer::Renderer->start;
 
-	$log->info('UPnPPlayer 0.3.3 (Perl) initialised, UDN=' . $prefs->get('udn'));
+	$log->info('UPnPPlayer 0.3.4 (Perl) initialised, UDN=' . $prefs->get('udn'));
 
 	return 1;
 }
